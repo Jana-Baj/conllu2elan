@@ -76,4 +76,4 @@ The converter applies the following rules to assign missing `nWord` values:
 
 ## Documentation
 
-See [`docs/conllu2elan_documentation.pdf`](docs/conllu2elan_documentation.pdf) for detailed documentation, including the conversion conventions, correction rules, and ELAN tier structure.
+See [PDF documentation](conllu2elan.pdf) for detailed documentation, including the conversion conventions, correction rules, and ELAN tier structure.
